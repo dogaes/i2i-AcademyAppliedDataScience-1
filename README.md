@@ -41,3 +41,8 @@ Logistic Regression came out slightly ahead — see the conclusion at the bottom
 - numpy
 - scikit-learn
 - certifi
+
+
+<img width="588" height="715" alt="Screenshot 2026-07-03 at 6 55 09 PM" src="https://github.com/user-attachments/assets/fe65ecf4-309d-4a76-8cb6-12b75f69906b" />
+<img width="589" height="716" alt="Screenshot 2026-07-03 at 6 55 52 PM" src="https://github.com/user-attachments/assets/68eeca09-6a30-4df9-a8ab-2c8aaa173017" />
+
